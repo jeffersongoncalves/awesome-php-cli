@@ -13,7 +13,7 @@
 | [**Context7 CLI**](https://github.com/jeffersongoncalves/context7-cli) | `v1.4.0` | 5 | ⭐ 4 |
 | [**DB CLI**](https://github.com/jeffersongoncalves/db-cli) | `1.4.2` | 36 | ⭐ 2 |
 | [**Deps CLI**](https://github.com/jeffersongoncalves/deps-cli) | `v1.2.1` | 14 | ⭐ 4 |
-| [**Filakit CLI**](https://github.com/jeffersongoncalves/filakit-cli) | `v1.2.2` | 96 | ⭐ 8 |
+| [**Filakit CLI**](https://github.com/jeffersongoncalves/filakit-cli) | `v1.2.2` | 97 | ⭐ 8 |
 | [**Filament Plugin CLI**](https://github.com/jeffersongoncalves/filament-plugin-cli) | `v1.3.3` | 51 | ⭐ 1 |
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
