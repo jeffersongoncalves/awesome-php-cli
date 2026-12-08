@@ -4,7 +4,7 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**12** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**11** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -16,7 +16,6 @@
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
 | [**Laravel Zero CLI**](https://github.com/jeffersongoncalves/laravel-zero-cli) | `v1.1.1` | 15 | ⭐ 1 |
-| [**Peek CLI**](https://github.com/jeffersongoncalves/peek-cli) | `v1.1.1` | 5 | ⭐ 5 |
 | [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | `1.14.0` | 81 | ⭐ 1 |
 | [**Screentest CLI**](https://github.com/jeffersongoncalves/screentest-cli) | `v1.1.1` | 113 | ⭐ 2 |
 | [**Secure Lock CLI**](https://github.com/jeffersongoncalves/secure-lock-cli) | `1.8.1` | 37 | ⭐ 1 |
