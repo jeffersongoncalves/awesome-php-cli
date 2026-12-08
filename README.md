@@ -4,11 +4,10 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**6** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**5** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**BB CLI**](https://github.com/jeffersongoncalves/bb-cli) | `v1.5.1` | 22 | ⭐ 3 |
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
 | [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | `1.14.0` | 81 | ⭐ 1 |
