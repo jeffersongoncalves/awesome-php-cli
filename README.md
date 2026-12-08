@@ -4,7 +4,7 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**16** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**15** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -17,7 +17,6 @@
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
 | [**KV CLI**](https://github.com/jeffersongoncalves/kv-cli) | `1.2.1` | 18 | ⭐ 1 |
-| [**Laravel Package CLI**](https://github.com/jeffersongoncalves/laravel-package-cli) | `v1.2.2` | 34 | ⭐ 1 |
 | [**Laravel Zero CLI**](https://github.com/jeffersongoncalves/laravel-zero-cli) | `v1.1.1` | 15 | ⭐ 1 |
 | [**Packagist CLI**](https://github.com/jeffersongoncalves/packagist-cli) | `1.2.1` | 12 | ⭐ 2 |
 | [**Peek CLI**](https://github.com/jeffersongoncalves/peek-cli) | `v1.1.1` | 5 | ⭐ 5 |
