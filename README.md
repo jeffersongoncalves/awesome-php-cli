@@ -4,11 +4,9 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**1** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**0** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
-| Project | Version | Downloads | Stars |
-|:--|:--:|:--:|:--:|
-| [**Secure Lock CLI**](https://github.com/jeffersongoncalves/secure-lock-cli) | `1.8.1` | 37 | ⭐ 1 |
+_No projects in this list right now. The tools that were here moved to [Awesome Rust CLI Projects](https://github.com/jeffersongoncalves/awesome-rust-cli)._
 
 ---
 
