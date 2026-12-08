@@ -4,7 +4,7 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**20** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**19** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -17,7 +17,6 @@
 | [**Filament Plugin CLI**](https://github.com/jeffersongoncalves/filament-plugin-cli) | `v1.3.3` | 51 | ⭐ 1 |
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
-| [**Jq CLI**](https://github.com/jeffersongoncalves/jq-cli) | `1.1.1` | 7 | ⭐ 1 |
 | [**KV CLI**](https://github.com/jeffersongoncalves/kv-cli) | `1.2.1` | 18 | ⭐ 1 |
 | [**Laravel Package CLI**](https://github.com/jeffersongoncalves/laravel-package-cli) | `v1.2.2` | 34 | ⭐ 1 |
 | [**Laravel Zero CLI**](https://github.com/jeffersongoncalves/laravel-zero-cli) | `v1.1.1` | 15 | ⭐ 1 |
@@ -31,4 +30,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-07. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-08. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
