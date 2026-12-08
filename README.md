@@ -4,12 +4,11 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**3** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**2** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | `1.14.0` | 81 | ⭐ 1 |
-| [**Screentest CLI**](https://github.com/jeffersongoncalves/screentest-cli) | `v1.1.1` | 113 | ⭐ 2 |
 | [**Secure Lock CLI**](https://github.com/jeffersongoncalves/secure-lock-cli) | `1.8.1` | 37 | ⭐ 1 |
 
 ---
