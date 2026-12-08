@@ -4,11 +4,10 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**15** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**14** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Banners CLI**](https://github.com/jeffersongoncalves/banners-cli) | `v1.3.1` | 11 | ⭐ 2 |
 | [**BB CLI**](https://github.com/jeffersongoncalves/bb-cli) | `v1.5.1` | 22 | ⭐ 3 |
 | [**Context7 CLI**](https://github.com/jeffersongoncalves/context7-cli) | `v1.4.0` | 5 | ⭐ 4 |
 | [**DB CLI**](https://github.com/jeffersongoncalves/db-cli) | `1.4.2` | 36 | ⭐ 2 |
