@@ -4,7 +4,7 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**19** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**18** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -23,7 +23,6 @@
 | [**Obsidian Notes CLI**](https://github.com/jeffersongoncalves/obsidian-notes-cli) | `1.1.1` | 30 | ⭐ 1 |
 | [**Packagist CLI**](https://github.com/jeffersongoncalves/packagist-cli) | `1.2.1` | 12 | ⭐ 2 |
 | [**Peek CLI**](https://github.com/jeffersongoncalves/peek-cli) | `v1.1.1` | 5 | ⭐ 5 |
-| [**Plump CLI**](https://github.com/jeffersongoncalves/plump-cli) | `v1.1.1` | 17 | ⭐ 5 |
 | [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | `1.14.0` | 81 | ⭐ 1 |
 | [**Screentest CLI**](https://github.com/jeffersongoncalves/screentest-cli) | `v1.1.1` | 113 | ⭐ 2 |
 | [**Secure Lock CLI**](https://github.com/jeffersongoncalves/secure-lock-cli) | `1.8.1` | 37 | ⭐ 1 |
