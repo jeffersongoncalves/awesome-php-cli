@@ -4,14 +4,13 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**11** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**10** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**BB CLI**](https://github.com/jeffersongoncalves/bb-cli) | `v1.5.1` | 22 | ⭐ 3 |
 | [**Context7 CLI**](https://github.com/jeffersongoncalves/context7-cli) | `v1.4.0` | 5 | ⭐ 4 |
 | [**DB CLI**](https://github.com/jeffersongoncalves/db-cli) | `1.4.2` | 36 | ⭐ 2 |
-| [**Deps CLI**](https://github.com/jeffersongoncalves/deps-cli) | `v1.2.1` | 14 | ⭐ 4 |
 | [**Filament Plugin CLI**](https://github.com/jeffersongoncalves/filament-plugin-cli) | `v1.3.3` | 51 | ⭐ 1 |
 | [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | `v1.1.1` | 31 | ⭐ 6 |
 | [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | `v1.1.1` | 16 | ⭐ 3 |
