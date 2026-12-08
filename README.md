@@ -4,7 +4,7 @@
 
 > Command-line tools built with **Laravel Zero** for everyday development workflows.
 
-**17** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**16** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -19,7 +19,6 @@
 | [**KV CLI**](https://github.com/jeffersongoncalves/kv-cli) | `1.2.1` | 18 | ⭐ 1 |
 | [**Laravel Package CLI**](https://github.com/jeffersongoncalves/laravel-package-cli) | `v1.2.2` | 34 | ⭐ 1 |
 | [**Laravel Zero CLI**](https://github.com/jeffersongoncalves/laravel-zero-cli) | `v1.1.1` | 15 | ⭐ 1 |
-| [**Obsidian Notes CLI**](https://github.com/jeffersongoncalves/obsidian-notes-cli) | `1.1.1` | 30 | ⭐ 1 |
 | [**Packagist CLI**](https://github.com/jeffersongoncalves/packagist-cli) | `1.2.1` | 12 | ⭐ 2 |
 | [**Peek CLI**](https://github.com/jeffersongoncalves/peek-cli) | `v1.1.1` | 5 | ⭐ 5 |
 | [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | `1.14.0` | 81 | ⭐ 1 |
