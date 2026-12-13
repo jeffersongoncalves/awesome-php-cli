@@ -8,6 +8,33 @@
 
 _No projects in this list right now. The tools that were here moved to [Awesome Rust CLI Projects](https://github.com/jeffersongoncalves/awesome-rust-cli)._
 
+## 🗄️ Archived (20)
+
+Read-only on GitHub, no longer maintained. Use the replacement instead.
+
+| Project | Replaced by |
+|:--|:--:|
+| [**Banners CLI**](https://github.com/jeffersongoncalves/banners-cli) | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) |
+| [**BB CLI**](https://github.com/jeffersongoncalves/bb-cli) | [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) |
+| [**Context7 CLI**](https://github.com/jeffersongoncalves/context7-cli) | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) |
+| [**DB CLI**](https://github.com/jeffersongoncalves/db-cli) | [**db-rust**](https://github.com/jeffersongoncalves/db-rust) |
+| [**Deps CLI**](https://github.com/jeffersongoncalves/deps-cli) | [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) |
+| [**Filakit CLI**](https://github.com/jeffersongoncalves/filakit-cli) | [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) |
+| [**Filament Plugin CLI**](https://github.com/jeffersongoncalves/filament-plugin-cli) | [**filament-plugin-rust**](https://github.com/jeffersongoncalves/filament-plugin-rust) |
+| [**Git Worktree CLI**](https://github.com/jeffersongoncalves/git-worktree-cli) | [**git-worktree-rust**](https://github.com/jeffersongoncalves/git-worktree-rust) |
+| [**Jira CLI**](https://github.com/jeffersongoncalves/jira-cli) | [**jira-rust**](https://github.com/jeffersongoncalves/jira-rust) |
+| [**Jq CLI**](https://github.com/jeffersongoncalves/jq-cli) | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) |
+| [**KV CLI**](https://github.com/jeffersongoncalves/kv-cli) | [**kv-rust**](https://github.com/jeffersongoncalves/kv-rust) |
+| [**Laravel Package CLI**](https://github.com/jeffersongoncalves/laravel-package-cli) | [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) |
+| [**Laravel Zero CLI**](https://github.com/jeffersongoncalves/laravel-zero-cli) | [**laravel-zero-cli-rust**](https://github.com/jeffersongoncalves/laravel-zero-cli-rust) |
+| [**Obsidian Notes CLI**](https://github.com/jeffersongoncalves/obsidian-notes-cli) | [**obsidian-notes-rust**](https://github.com/jeffersongoncalves/obsidian-notes-rust) |
+| [**Packagist CLI**](https://github.com/jeffersongoncalves/packagist-cli) | [**packagist-rust**](https://github.com/jeffersongoncalves/packagist-rust) |
+| [**Peek CLI**](https://github.com/jeffersongoncalves/peek-cli) | [**peek-rust**](https://github.com/jeffersongoncalves/peek-rust) |
+| [**Plump CLI**](https://github.com/jeffersongoncalves/plump-cli) | [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) |
+| [**Repos CLI**](https://github.com/jeffersongoncalves/repos-cli) | [**repos-rust**](https://github.com/jeffersongoncalves/repos-rust) |
+| [**Screentest CLI**](https://github.com/jeffersongoncalves/screentest-cli) | [**screentest-rust**](https://github.com/jeffersongoncalves/screentest-rust) |
+| [**Secure Lock CLI**](https://github.com/jeffersongoncalves/secure-lock-cli) | [**secure-lock-rust**](https://github.com/jeffersongoncalves/secure-lock-rust) |
+
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-13. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
